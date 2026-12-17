@@ -122,10 +122,8 @@ The goal of FarmConnect is to provide a digital marketplace where farmers can di
 
 ## 👥 Team Project
 
-Developed as a 6th Semester Software Engineering Project by a team of three members.
+Developed as a 6th Semester Software Engineering Project by a team of two members.
+- Meera Sachchade
+- Jhanvi Ramani
 
----
-
-## 📧 Contact
-
-For project-related queries, please create an issue in the repository.
+(For project-related queries, please create an issue in the repository.)
